@@ -1,5 +1,8 @@
-# ProjectChurn
-# 📉 Customer Churn Prediction
+# ProjectChurn (Legacy Reference)
+
+> [!NOTE]
+> **Archived legacy academic project.** This repository preserves the original CRISP-DM notebook and assignment deliverable for historical reference.
+> For the modern, production-structured version with modular OOP architecture, automated tests, MLflow tracking, FastAPI service, Docker, and a Streamlit decision-support demo, see **[Onirb/ProjectChurn_POO](https://github.com/Onirb/ProjectChurn_POO)**.
 
 This project is part of a data science assignment focused on **predicting customer churn** in the telecommunications industry using machine learning techniques. The full pipeline follows the **CRISP-DM methodology**, from business understanding to model evaluation and deployment recommendations.
 
